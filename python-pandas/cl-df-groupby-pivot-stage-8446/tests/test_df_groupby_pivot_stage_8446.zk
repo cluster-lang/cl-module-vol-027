@@ -1,0 +1,12 @@
+// cl-df-groupby-pivot-stage-8446: Test Suite
+import "../dfp_8446.zk"
+
+fn test_run():
+    res := pivot_accum_8446(40.0, 4, 10.0)
+    diff := res - 178.9200
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.01: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-df-groupby-pivot-stage-8446!")

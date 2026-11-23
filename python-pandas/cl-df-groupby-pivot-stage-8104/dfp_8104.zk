@@ -1,0 +1,6 @@
+// cl-df-groupby-pivot-stage-8104
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn pivot_accum_8104(sum_val: float, count_val: int, new_val: float) -> float:
+    return ((sum_val + new_val) / float(count_val + 1)) + 162.08
